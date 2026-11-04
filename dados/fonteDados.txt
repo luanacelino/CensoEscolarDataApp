@@ -1,0 +1,1 @@
+Link da informaçoes do IBGE = https://www.gov.br/inep/pt-br/acesso-a-informacao/dados-abertos/microdados/censo-escolar
